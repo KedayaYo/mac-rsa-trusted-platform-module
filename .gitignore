@@ -9,6 +9,7 @@ target/
 .vscode/
 
 # 日志与临时文件
+logs/
 *.log
 *.tmp
 .DS_Store
