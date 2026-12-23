@@ -1,0 +1,6 @@
+license:
+  # 与验签端的协议版本保持一致
+  version: v1
+  # 私钥仅保存在签发机
+  key-dir: ./license/keys
+  output: ./license/output/license.lic
